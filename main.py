@@ -4,18 +4,19 @@
 Writes one funny line (the alarm clock's excuse note) to /output/entry.txt.
 Deterministic: the same line on every run.
 
-The line is voiced by the clock itself: a formal excuse-note frame, the
-believable 9-minute snooze intervals (6:00, 6:09, 6:18) getting quieter
-like apologies, and a closing confession that it became an accomplice.
+The line is voiced by the clock itself, owning a bigger crime than
+snooze: it lied about what day it was. Four short beats — the lie, the
+correction, the visible consequence (pancakes on a workday), and the
+clock's power-trip confession as the closing punchline.
 """
 
 import os
 import sys
 
 ENTRY = (
-    "Dear Boss: please excuse him. I rang at 6:00, 6:09, and 6:18, "
-    "each time quieter, like I was apologizing for waking him. "
-    "I'm not his alarm anymore; I'm his accomplice."
+    "Please excuse him: I told him it was Sunday. "
+    "It is Wednesday. He made pancakes. "
+    "I have never felt more powerful."
 )
 
 
